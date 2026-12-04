@@ -1614,5 +1614,26 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/55/27/c255275e-851a-ff7f-42ea-e08b3e6bba77/Screenshot_iPhone_17_09-11-2026_at_12.13.06_U202fAM.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/26/ac/f926ac8d-3778-4584-ff3d-4a3e5ba574b4/Screenshot_iPhone_17_09-11-2026_at_12.13.18_U202fAM.png/320x480bb.jpg"
     ]
+  },
+  {
+    "id": "app-56",
+    "name": "圖紙對比",
+    "description": "圖紙對比幫助工料測量師、建築師、工程師、承建商及項目團隊核對工程圖紙的不同版本。 把原有圖紙加入 Set A，把更新圖紙加入 Set B，即可查看哪些圖紙新增、缺少或有修訂，並在兩版圖面定位改動。 • 匯入與配對 支援多頁 PDF 及 PNG、JPEG、TIFF 圖片。可按圖號、圖號尾碼或指定的共同特徵配對。分析前可查看重複圖號及未配對圖",
+    "category": "實用工具",
+    "links": {
+      "apple": "https://apps.apple.com/hk/app/%E5%9C%96%E7%B4%99%E5%B0%8D%E6%AF%94/id6842037423?uo=4"
+    },
+    "screenshots": [],
+    "version": "1.1",
+    "storeCategory": "Utilities",
+    "storeName": "圖紙對比",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/4c/5e/8f4c5e77-47bd-e894-0f10-61a62a5a2557/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "updated": "2026-12-03",
+    "appleScreenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/34/5b/3c345b0f-c922-999b-e3e3-77684409a4f4/_U622a_U5716-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/38/0c/20380cc5-37ce-ba2d-eea7-04e60e16b699/_U622a_U5716-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/6d/ae/4a6daeaa-5393-09b3-8373-92b6f9978433/_U622a_U5716-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/47/6b/fb476b6a-6ed7-eccf-d11c-b759a12fd88c/_U622a_U5716-4.png/320x480bb.jpg"
+    ]
   }
 ]
