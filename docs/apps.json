@@ -373,13 +373,13 @@
       "assets/app-14-screen-1.jpg",
       "assets/app-14-screen-2.jpg"
     ],
-    "version": "6.3",
-    "updated": "2026-12-02",
-    "releaseNotes": "Layout improvement",
+    "version": "6.5",
+    "updated": "2026-12-05",
+    "releaseNotes": "優化chat bot",
     "storeCategory": "Reference",
     "searchKeywords": "建築字典 查閱建築行業用語，亦提供語音內容。 實用工具",
     "storeName": "建築字典",
-    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/3f/1a/103f1aa0-8ef2-7cc4-2266-5e5218d48d3b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/e7/adede7e4-dd18-1563-2a93-2d2a84bb4129/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "appleScreenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/af/6c/21af6cfa-e530-0868-2072-e4ebc3f4bf92/Screenshot_iPhone_17_28-10-2026_at_12.28.34_U202fAM.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/e5/d0/8de5d030-f4fa-5a9a-c195-5a24de71a60f/Screenshot_iPhone_17_28-10-2026_at_12.28.37_U202fAM.png/320x480bb.jpg",
@@ -1372,7 +1372,7 @@
       "assets/app-47-screen-1.jpg",
       "assets/app-47-screen-2.jpg"
     ],
-    "version": "1.4",
+    "version": "1.6",
     "updated": "2026-12-05",
     "releaseNotes": "layout improvement",
     "video": {
@@ -1384,7 +1384,7 @@
     "storeCategory": "Social Networking",
     "searchKeywords": "好好愛你 以伴侶相處為主題，為日常關係留一份用心。 生活與健康",
     "storeName": "好好愛你",
-    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/ba/80/9eba805c-e3ff-0396-5240-9191141566d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/31/e5/5c31e558-1aea-9966-4c45-93ebc411c463/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "appleScreenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/7e/bf/c47ebf5b-6148-89ac-81c9-1111baa506f1/Screenshot_iPhone_17_11-10-2026_at_9.48.41_U202fPM.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/7e/44/e67e4431-ae26-4511-3c97-10bc17f915bb/Screenshot_iPhone_17_11-10-2026_at_9.49.50_U202fPM.png/320x480bb.jpg",
@@ -1624,10 +1624,10 @@
       "apple": "https://apps.apple.com/hk/app/%E5%9C%96%E7%B4%99%E5%B0%8D%E6%AF%94/id6842037423?uo=4"
     },
     "screenshots": [],
-    "version": "1.8",
+    "version": "1.9",
     "storeCategory": "Utilities",
     "storeName": "圖紙對比",
-    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/0f/3b/0b0f3b4c-575c-f52f-eb05-f5028138e5a2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/fa/cf/72facf46-57cf-1040-b74b-724dd85cd119/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "updated": "2026-12-05",
     "appleScreenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/5e/38/fe5e3862-ff34-5a69-ad6a-87da46926eb1/01-Version-Comparison.png/320x480bb.jpg",
@@ -1639,6 +1639,6 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/70/e6/cd70e637-f539-5ace-d2cc-b5c4ea579650/07-Quantity-Takeoff.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/eb/b4/b0ebb438-05dc-4f43-d4d5-c1f1c04c1c0c/08-Bill-Preparation.png/320x480bb.jpg"
     ],
-    "releaseNotes": "新增載入與對比進度\n三語設定\n雙指縮放"
+    "releaseNotes": "優化度數功能\n圖紙及Quantity之間的來回關係"
   }
 ]
