@@ -373,13 +373,13 @@
       "assets/app-14-screen-1.jpg",
       "assets/app-14-screen-2.jpg"
     ],
-    "version": "6.5",
-    "updated": "2026-12-05",
+    "version": "7.0",
+    "updated": "2026-12-12",
     "releaseNotes": "優化chat bot",
     "storeCategory": "Reference",
     "searchKeywords": "建築字典 查閱建築行業用語，亦提供語音內容。 實用工具",
     "storeName": "建築字典",
-    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/e7/adede7e4-dd18-1563-2a93-2d2a84bb4129/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/9b/e3/8a9be3de-f4e2-b4d5-582a-4dfd481dc7fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "appleScreenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/af/6c/21af6cfa-e530-0868-2072-e4ebc3f4bf92/Screenshot_iPhone_17_28-10-2026_at_12.28.34_U202fAM.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/e5/d0/8de5d030-f4fa-5a9a-c195-5a24de71a60f/Screenshot_iPhone_17_28-10-2026_at_12.28.37_U202fAM.png/320x480bb.jpg",
@@ -757,22 +757,22 @@
       "assets/app-28-screen-1.jpg",
       "assets/app-28-screen-2.jpg"
     ],
-    "version": "2.5",
-    "updated": "2026-12-06",
-    "releaseNotes": "• 統一啟動畫面的圖示、字體和配色。\n• 首頁把繼續閱讀、朗讀、搜尋和練習入口放得更清楚。\n• 同一篇章可直接切換原文、漫畫和練習。漫畫可放大，並可對照古文句段。\n• 整理 AI 導讀的服務選擇與操作，方便查看篇章摘要和白話解說。\n• 將介面風格和閱讀配色集中在同一頁，選擇時可即時預覽。",
+    "version": "2.6",
+    "updated": "2026-12-12",
+    "releaseNotes": "版面優化",
     "storeCategory": "Reference",
     "searchKeywords": "孫子兵法十三章 閱讀十三篇兵法內容，並聆聽多語語音。 閱讀與文學",
     "storeName": "孫子兵法十三章",
-    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/8f/3a/528f3a0d-f6a7-dd9d-b5b8-28e2911deb7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/e6/23/ace6237b-97fb-b603-7784-2922c2786caa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "appleScreenshots": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/30/a6/be30a652-25dc-16aa-88c8-6c0a5342eb1d/05-Contents.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/30/20/3330206c-e949-7d73-df66-f410f7e784ec/01-Original.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/d5/e2/97d5e270-042b-485d-ffc7-f6ba8025d7bd/02-Comics.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/98/6a/d9986ab7-3dff-a337-b44f-6603b87e6259/03-Practice.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/ca/14/92ca1446-9f47-b52b-cbb9-534f5dc4974e/04-AI-Guide.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/5f/17/0b5f1774-37b5-0cff-57e2-1eac0670446a/06-Full-Page.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/50/cd/7b50cde8-780f-747c-4ffe-c46811dce6c3/07-Original-Context.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/68/45/b06845b9-2f7f-3eef-7dfe-51143bb8c95b/08-Explanation.png/320x480bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/5b/c5/2d5bc590-d06a-cc46-68c4-a344cf12a2d5/01-Contents.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/88/85/8788853d-21a0-9043-dddc-d8161851fd7f/02-Passage-Comic.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/f7/92/68f79234-a902-3a52-6801-001131bf41dd/03-Full-Screen.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/d7/9b/5cd79bf2-c62e-1ae5-0802-9489f137de6d/04-Original.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/24/56/3b2456ac-2e2c-9761-93b2-309a7115450f/05-Read-Aloud.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/9b/94/589b94f1-a055-8784-ceda-4d7a3a02599e/06-Practice.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/db/e6/87dbe6d8-4886-d564-2786-3fa5880165e2/07-AI-Guide.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/8f/d1/b58fd1af-8a55-419f-533b-0d9ea11aa930/08-Plain-Chinese.png/320x480bb.jpg"
     ]
   },
   {
@@ -1624,21 +1624,21 @@
       "apple": "https://apps.apple.com/hk/app/%E5%9C%96%E7%B4%99%E5%B0%8D%E6%AF%94/id6842037423?uo=4"
     },
     "screenshots": [],
-    "version": "2.5",
+    "version": "2.7",
     "storeCategory": "Utilities",
     "storeName": "圖紙對比",
-    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/5a/fa/6f5afaca-46a4-ea6b-bc2c-0d5416096777/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "updated": "2026-12-09",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/dc/4e/a7dc4e0a-a63b-1657-c415-8e38fc323be0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "updated": "2026-12-12",
     "appleScreenshots": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/cb/43/25cb4361-b8ea-370f-cee7-097cf1209f20/01-PDF-Comparison.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/0d/34/ee0d3453-6a30-ebd2-9f50-da435357affb/02-Highlighted-Overlay.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/4c/e0/004ce0ec-90af-8d17-6eb5-cd0df2b49862/03-Illustrated-Sharing.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/d2/f7/d9d2f7c9-d573-c206-b37e-c5e2147b1306/04-Drawing-Measurements.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/35/4d/0e354deb-f1cd-421d-9004-5af69815bd4b/05-Quantity-Takeoff.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/d9/36/a5d936be-e7ad-2e34-87da-e1ca09aea314/06-Bill-of-Quantities.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/25/a6/cc25a697-ea04-a84c-2c22-f9121d7b7212/07-DXF-Takeoff.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/7c/4d/be7c4df8-1693-4776-aa6a-8fff76fc1e43/08-IFC-3D-Full-Screen.png/320x480bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/73/a5/a973a53a-c2ee-d873-621e-3c696286f683/01-PDF-Diff.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/37/0f/3c370f15-a263-4188-19c2-a56d630d61ab/02-PDF-Detail.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/f5/b0/e4f5b088-1a43-16db-bd3a-2f227c1c2d4c/03-PDF-Overlay.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/97/42/a89742a0-9d4c-e701-aca1-3738b10e451d/04-DXF-Layers.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/37/35/e0373591-096c-8deb-cec2-ca43fae46547/05-DXF-Takeoff.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/46/5d/e5465d85-d78f-d2ab-6dc7-c4f8ca74e4d3/06-IFC-3D.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/fc/92/2bfc92e7-86a5-7fe9-4cc3-38ebf7cbb809/07-IFC-Quantity.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/8c/c3/4e8cc36f-eb29-e4a1-ea68-a5f8e3ea2689/08-Measure.png/320x480bb.jpg"
     ],
-    "releaseNotes": "1. auto taking off: 自動偵測area + girth + counting (視乎圖紙Quality, 點線較清楚明確的detection會較準確, 即使有偏差, 亦可人手調整）\n2. 更新「圖文分享卡」"
+    "releaseNotes": "Layout improvements 簡單易用"
   }
 ]
