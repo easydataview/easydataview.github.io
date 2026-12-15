@@ -1640,5 +1640,28 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/8c/c3/4e8cc36f-eb29-e4a1-ea68-a5f8e3ea2689/08-Measure.png/320x480bb.jpg"
     ],
     "releaseNotes": "Layout improvements 簡單易用"
+  },
+  {
+    "id": "app-57",
+    "name": "影片字幕",
+    "description": "《影片字幕》可辨識同一段影片中混用的廣東話、英文和普通話，自動生成帶時間碼的字幕。 你可以在 iPhone 或 iPad 上邊看影片邊改字幕，完成剪輯後直接匯出。 • 從相簿或檔案匯入影片，使用混合語言模式或手動選擇單一語言。加入新片段時，App 會按專案的辨識語言為新片段生成字幕。 • 修改字幕文字和起訖時間。可為指定片段另選語言重新辨",
+    "category": "實用工具",
+    "links": {
+      "apple": "https://apps.apple.com/hk/app/%E5%BD%B1%E7%89%87%E5%AD%97%E5%B9%95/id6846777034?uo=4"
+    },
+    "screenshots": [],
+    "version": "1.0",
+    "storeCategory": "Utilities",
+    "storeName": "影片字幕",
+    "appleArtwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/3d/be/a03dbee6-81a5-09bf-f9f0-a4fc3d63e4af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "updated": "2026-12-15",
+    "appleScreenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/48/31/a14831ce-6672-b92f-2e9f-814ccf3a4153/01-_U5f71_U7247_U526a_U8f2f.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/a2/78/3ca27812-3ff0-3349-bf55-41289ba09db8/02-_U6df7_U5408_U8a9e_U8a00_U5b57_U5e55.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/ef/11/ebef1195-a659-cfa9-8cd3-41cefa1a0c72/03-_U91cd_U65b0_U8fa8_U8b58_U7247_U6bb5.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/9b/63/dd9b6383-4fca-3951-2edb-938582e87255/04-_U5b57_U5e55_U5916_U89c0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/c0/0c/22c00c21-835f-1d55-b25a-7985c12a4c5b/05-_U532f_U51fa_U5f71_U7247_U6216SRT.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/17/8d/f6178d05-359f-1d82-26f4-baee2b039554/06-_U5206_U4eab_U8207_U8a55_U5206.png/320x480bb.jpg"
+    ]
   }
 ]
